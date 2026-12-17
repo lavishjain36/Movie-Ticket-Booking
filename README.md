@@ -128,10 +128,6 @@ GET /api/bookings/user/{userId}
 
 
 
-
-👨‍💻 Author
-Developed by Ravi Varma
-
 📌 Note
 This project is built for learning and portfolio purposes. It demonstrates full-stack development using modern Java and React technologies.
 
